@@ -1,0 +1,18 @@
+-- Script de creación de Base de Datos y Tabla 
+-- Base de Datos
+CREATE DATABASE IF NOT EXISTS dsfinal;
+USE dsfinal;
+
+
+CREATE TABLE IF NOT EXISTS vehiculo (
+    Id INT AUTO_INCREMENT PRIMARY KEY,
+    Patente VARCHAR(100) NOT NULL,
+    Modelo VARCHAR(100) NOT NULL,
+    Anio VARCHAR(100) NOT NULL,
+
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+
+
